@@ -1,0 +1,161 @@
+/* Reset di base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: #6c757d;
+    background-image: url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1920&h=1080&fit=crop');
+    background-size: cover;
+    background-position: center;
+    padding: 150px 20px;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 4rem;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* Sezione Film */
+#films {
+    background-color: #f8f9fa;
+}
+
+#films h2 {
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.card {
+    border: 1px solid #ddd;
+}
+
+.card img {
+    height: 350px;
+    object-fit: cover;
+}
+
+.badge {
+    font-size: 0.8rem;
+}
+
+/* Form Lavora con Noi */
+#contact {
+    background-color: #343a40;
+}
+
+#contact h2 {
+    font-size: 2rem;
+}
+
+.form-control {
+    border: 1px solid #495057;
+    padding: 10px;
+}
+
+.btn-danger {
+    padding: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #000;
+}
+
+footer h5 {
+    color: #dc3545;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer hr {
+    border-color: #333;
+}
+
+/* Utilities */
+.bg-black {
+    background-color: #000;
+}
+
+/* Carosello */
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.carousel-caption h5 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Accordion FAQ */
+.accordion-button:not(.collapsed) {
+    background-color: #dc3545;
+    color: white;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: #dc3545;
+}
+
+.accordion-item {
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.accordion-body {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Card migliorata */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
